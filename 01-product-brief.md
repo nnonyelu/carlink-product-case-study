@@ -63,5 +63,5 @@ Targets are starting guesses for a pilot, to be revised after interviews.
 ## Change log
 | Version | Date | What changed |
 |---|---|---|
-| 0.1 | 24 December 2026 | First draft |
+| 0.1 | 24 December 2026 | First draft | Did not make it to Github
 | 0.2 | 27 December 2026 | Added request frequency, joining rule and settlement details; noted that sales and matches are not recorded |
